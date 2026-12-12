@@ -3,17 +3,46 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Diem</title>
+<title>Diem – Shared Planner</title>
+<meta name="description" content="Diem is an all-in-one planner for events, tasks and notes, organized in Spaces you can keep to yourself or share with the people you plan with.">
+<meta property="og:title" content="Diem – Shared Planner">
+<meta property="og:description" content="Calendar, tasks & notes, in Spaces you can share. Free, no ads.">
+<meta property="og:image" content="https://diem.team/images/icon.png">
+<link rel="icon" href="/images/icon.png">
 <style>
-  :root { color-scheme: light dark; }
-  body { font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; max-width: 720px; margin: 0 auto; padding: 64px 20px; text-align: center; }
-  h1 { font-size: 3em; margin-bottom: 0.1em; }
-  a { color: #eb4459; }
+  :root { color-scheme: light dark; --red: #ff2d55; }
+  body { font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; margin: 0; text-align: center; }
+  main { max-width: 1040px; margin: 0 auto; padding: 64px 20px 40px; }
+  .icon { width: 112px; height: 112px; border-radius: 25px; }
+  h1 { font-size: 3em; margin: 0.3em 0 0.1em; }
+  .tagline { font-size: 1.35em; margin: 0 auto 0.6em; max-width: 560px; }
+  .sub { color: #888; margin: 0 auto 1.6em; max-width: 560px; }
+  .button { display: inline-block; background: var(--red); color: #fff; text-decoration: none; font-weight: 600;
+            padding: 14px 28px; border-radius: 999px; }
+  .shots { display: flex; gap: 20px; justify-content: center; margin: 56px 0 24px; flex-wrap: wrap; }
+  .shots img { width: 300px; max-width: 80vw; border-radius: 28px; }
+  footer { padding: 24px 20px 48px; color: #888; font-size: 0.9em; }
+  a { color: var(--red); }
 </style>
 </head>
 <body>
-<h1>Diem</h1>
-<p>A planner for events, tasks and notes, organized in Spaces you can share with friends.</p>
-<p><a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms of Use</a> · <a href="mailto:support@diem.team">Contact</a></p>
+<main>
+  <img class="icon" src="/images/icon.png" alt="Diem app icon">
+  <h1>Diem</h1>
+  <p class="tagline">Calendar, tasks &amp; notes, in Spaces you can share.</p>
+  <p class="sub">Plan your own days and the ones you share: one Space for you, one for home, one for work, one for the trip with friends. Free, no ads.</p>
+
+  <a class="button" href="https://apps.apple.com/app/id6829925255">Get Diem on the App Store</a>
+
+  <div class="shots">
+    <img src="/images/01-timeline.jpg" alt="Diem's Timeline: your day at a glance">
+    <img src="/images/03-space.jpg" alt="A Space with its members, titles and labels">
+    <img src="/images/04-event.jpg" alt="An event shared with friends">
+  </div>
+</main>
+<footer>
+  <a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms of Use</a> · <a href="mailto:support@diem.team">Contact</a>
+  <br>© 2026 Diem
+</footer>
 </body>
 </html>
